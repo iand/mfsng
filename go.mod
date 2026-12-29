@@ -1,6 +1,6 @@
 module github.com/iand/mfsng
 
-go 1.19
+go 1.26.2
 
 require (
 	github.com/google/go-cmp v0.5.9
